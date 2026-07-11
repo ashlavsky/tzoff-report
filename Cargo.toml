@@ -1,0 +1,12 @@
+[package]
+name = "tzoff-report"
+version = "0.1.0"
+edition = "2021"
+authors = ["Hugo Ramos"]
+license = "MIT"
+
+[lib]
+name = "tzoff"
+path = "src/lib.rs"
+
+[dependencies]
