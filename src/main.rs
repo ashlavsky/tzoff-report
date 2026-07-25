@@ -1,4 +1,3 @@
 fn main() {
-    eprintln!("tzoff <ZONE> --at <INSTANT>");
-    std::process::exit(2);
+    std::process::exit(tzoff::run(std::env::args().skip(1)));
 }
